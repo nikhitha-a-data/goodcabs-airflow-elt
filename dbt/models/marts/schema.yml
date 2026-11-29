@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: mart_city_performance
+    description: Monthly city-level trip volume and distance metrics ready for BI reporting.
+    columns:
+      - name: city_id
+        tests:
+          - not_null
+      - name: city_name
+        tests:
+          - not_null

@@ -12,10 +12,17 @@ Built an automated daily batch ELT pipeline for a Tier-2 mobility platform to tr
 ## Repository Structure
 * `dags/` — Airflow daily ELT DAG (`goodcabs_daily_elt.py`)
 * `dbt/` — `dbt-snowflake` project configuration, staging models, marts, and tests
-* `scripts/` — Ingestion and data preparation scripts
-* `config/` & `plugins/` — Airflow configuration and custom plugins
+* `sql/` — Snowflake warehouse setup and stage loading queries
+* `config/` — Airflow configuration files
 * `powerbi/` — Power BI `.pbix` report and dashboard previews
 * `Dockerfile` & `docker-compose.yaml` — Containerized Airflow + dbt environment
 
-## Live Dashboard
-*[Link to NovyPro Interactive Dashboard — Coming Soon]*
+## Dashboard Previews
+### Executive Performance
+![Executive Performance](powerbi/page_1.png)
+
+### Operational Deep Dive
+![Operational Deep Dive](powerbi/page_2.png)
+
+### Target Analytics
+![Target Analytics](powerbi/page_3.png)
